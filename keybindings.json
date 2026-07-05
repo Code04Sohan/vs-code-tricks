@@ -1,0 +1,21 @@
+// Place your key bindings in this file to override the defaults
+// This Exact Key Shortcut help you to open Powershell in intregated terminal right into the project folder from any drive
+[
+    {
+        "key": "ctrl+alt+t",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "workbench.action.terminal.toggleTerminal",
+                {
+                    "command": "workbench.action.terminal.sendSequence",
+                    "args": {
+                        "text": "d:; Set-Location -LiteralPath '${workspaceFolder}'\u000D"
+                    }
+                }
+            ]
+        },
+        "when": "editorTextFocus || explorerViewletFocus"
+    }
+]
+
