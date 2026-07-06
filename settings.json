@@ -1,0 +1,13 @@
+// Add this at end of your user settings to open powershell from any drive at correct root location so program not crash as boot
+"terminal.integrated.profiles.windows": {
+    "Auto-Start Terminal": {
+        "path": "powershell.exe",
+        "args": [
+            "-NoExit",
+            "-Command",
+            "d:; Set-Location -LiteralPath '${workspaceFolder}'"
+        ],
+        "icon": "terminal-powershell"
+    }
+},
+"terminal.integrated.defaultProfile.windows": "Auto-Start Terminal"
